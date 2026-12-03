@@ -19,10 +19,8 @@ npm run build
 # or
 ng build
 
-# Run tests with Karma
+# Run tests with Jest
 npm test
-# or
-ng test
 
 # Watch mode for development builds
 npm run watch

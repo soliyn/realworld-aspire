@@ -1,1 +1,26 @@
 /* You can add global styles to this file, and also import other style files */
+
+/*
+ * Bootstrap utilities used by the app that the minimal Conduit theme
+ * (src/theme/conduit.css) does not include.
+ */
+.text-center {
+  text-align: center !important;
+}
+
+.text-danger {
+  color: var(--danger) !important;
+}
+
+.alert {
+  padding: 0.75rem 1.25rem;
+  margin-bottom: 1rem;
+  border: 1px solid transparent;
+  border-radius: 0.25rem;
+}
+
+.alert-danger {
+  color: var(--danger);
+  background-color: #f2dede;
+  border-color: var(--danger-light);
+}
